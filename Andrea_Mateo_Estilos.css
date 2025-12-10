@@ -1,0 +1,210 @@
+*{
+    box-sizing: border-box;
+}
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #CDC1FF;
+  overflow-x: hidden;
+  
+}
+
+header h2 {
+    text-align: center;
+    font-size: 6vw;
+    color: black;
+}
+#header {
+    display: flex; 
+    justify-content: space-around;
+    align-items: center;
+    gap: 1vw; 
+
+    background-color: white;
+    color: #8E05C2;
+    border-radius: 3vh;
+    border: 2vw solid #700B97;
+    
+    padding: 2vw; 
+    margin: 1vw;
+    width: 97vw;
+
+
+}
+
+
+#información {
+    border: 4px solid #700B97;
+    border-radius: 2vh; 
+    width: 50vw;
+    font-size: 4vh;
+    padding: 0 1.5vw;
+
+    
+}
+#información p {
+    font-size: 2vh; 
+    text-align: justify;
+    color:black;
+
+}
+#información h6 {
+    font-size: 2vh; 
+    text-align: center;
+
+}
+
+#FotoPersonal {
+    width: 30vw; 
+    height: fit-content;
+    border-radius: 3vh;
+    border: 4px solid #700B97;
+
+}
+
+main {
+    display: grid; 
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 2fr repeat(2, 1fr); 
+    gap: 2vw;
+
+    max-width: 95vw;
+    margin: 0.5vh auto; 
+
+}
+
+#Competencias, #Formacion, #Idiomas, #DatosInteres  {
+    background-color: white;
+    color: black;
+    border-radius: 3vh;
+    border: 2vw solid #700B97;
+
+    padding: 1.5vh 2vw; 
+    height: fit-content;
+}
+/*Cambio el estilo de los puntos de lista*/
+ul {
+    list-style: none; /* puntos por defecto*/
+}
+
+ul li::before {
+    content:'';
+    background-image: url("AccentureLogo.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    
+    display: inline-block;
+    width: 20px;  
+    height: 15px;
+    margin-right: 8px;
+
+    vertical-align:middle; /*Alineo respecto al txt*/
+}
+
+ul li {
+    padding-bottom: 2vh;
+}
+
+.title { 
+    border: 2px solid aliceblue;
+    font-size: 4vw;
+
+    text-align: center;
+    padding:0.5vw; 
+    
+}
+a {
+    text-decoration: none;
+    color: #8E05C2;
+}
+strong {
+    font-size: 2vh;
+}
+#Competencias h4, #Formacion h4{
+    text-align: center;
+    font-size: 3vh;
+}
+
+
+/*COMPETENCIAS*/
+
+#Competencias{
+    grid-row: 1/3; 
+    margin: auto;
+    width: fit-content; 
+    
+}
+#Competencias img {
+    width: 5vw; 
+    height: 5vh;
+    margin: 1vw;
+}
+
+.Subcompetencias {
+    border: 0.5vw solid #700B97; 
+    border-radius: 3vh;
+    margin-top: 4vh; 
+    padding: 1.5vw;
+    
+}
+
+/*FORMACIÓN*/
+#AcademicaX {
+
+    display: flex;
+    justify-content: space-between;
+    text-wrap: wrap;
+    gap: 1vh 2vw;
+    align-items: center;
+
+
+}
+#Academica hr {
+    align-self: stretch; /*Obligo a que la hr no se modifique por el flex*/
+}
+#Academica, #Extra {
+    
+    border: 0.5vw solid #700B97; 
+    border-radius: 3vh;
+    margin-top: 4vh; 
+    padding: 1.5vw;
+}
+#Academica1 h5, #Academica2 h5 {
+    margin: auto; 
+}
+#Academica1 h6, #Academica2 h6 {
+    margin: auto; 
+}
+#Academica2 {
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3vw; 
+    font-size: small;
+}
+
+/*IDIOMAS*/
+#Idiomas strong {
+    font-size: 1.5vw;
+    padding: 0 0.5vw;
+}
+#Idiomas h5 {
+    padding: 0;
+    margin-top: 0;
+    font-size: 1.5vw;
+}
+/*EXPERIENCIA*/
+#DatosInteres {
+    grid-column: 1/3;
+    font-size: 3vh;
+}
+
+/*FOOTER*/
+
+footer {
+    color: black;  
+    padding: 0 1vw;
+    margin-top:0;
+    
+}
